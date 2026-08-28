@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="780">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#eefbf7"/><stop offset=".52" stop-color="#eef7ff"/><stop offset="1" stop-color="#fff3e8"/>
+</linearGradient>
+<linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f8fbfc"/>
+</linearGradient>
+</defs>
+<rect width="1440" height="780" rx="42" fill="url(#bg)"/>
+<circle cx="1260" cy="100" r="100" fill="#d9f3e7"/>
+<circle cx="1360" cy="205" r="60" fill="#ffe2bf"/>
+<rect x="65" y="58" width="900" height="664" rx="34" fill="url(#card)" stroke="#dbe7e6"/>
+<text x="108" y="132" font-family="Arial" font-size="31" font-weight="700" fill="#16364b">Food Market Price Fairness Monitor</text>
+<text x="108" y="168" font-family="Arial" font-size="17" fill="#6b7e8e">Local price variation • supply pressure • transport • weather • demand</text>
+
+<rect x="108" y="215" width="238" height="142" rx="24" fill="#eef9f3"/>
+<circle cx="227" cy="278" r="35" fill="#2e9a70"/>
+<path d="M207 287h40M214 265h26v18h-26zM220 252v13" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round"/>
+<text x="139" y="331" font-family="Arial" font-size="15" fill="#536b7c">Market coverage</text>
+
+<rect x="370" y="215" width="238" height="142" rx="24" fill="#eef7ff"/>
+<circle cx="489" cy="278" r="35" fill="#2c7fd4"/>
+<path d="M468 298l20-22 14 11 16-23" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="401" y="331" font-family="Arial" font-size="15" fill="#536b7c">Price variation</text>
+
+<rect x="632" y="215" width="238" height="142" rx="24" fill="#fff5e8"/>
+<circle cx="751" cy="278" r="35" fill="#e49a42"/>
+<path d="M730 292h42M736 264h30v28h-30z" fill="none" stroke="#fff" stroke-width="7"/>
+<text x="664" y="331" font-family="Arial" font-size="15" fill="#536b7c">Supply context</text>
+
+<rect x="108" y="396" width="762" height="248" rx="26" fill="#f6fafc"/>
+<text x="140" y="440" font-family="Arial" font-size="19" font-weight="700" fill="#16364b">Explainable fairness-screening layers</text>
+<rect x="140" y="474" width="600" height="16" rx="8" fill="#e2e9ed"/>
+<rect x="140" y="474" width="402" height="16" rx="8" fill="#2e9a70"/>
+<text x="140" y="526" font-family="Arial" font-size="15" fill="#667b8c">Price deviation • supply availability • transport pressure</text>
+<text x="140" y="556" font-family="Arial" font-size="15" fill="#667b8c">Weather pressure • demand pressure • observation recency</text>
+<text x="140" y="586" font-family="Arial" font-size="15" fill="#667b8c">Market-level and item-level comparisons</text>
+
+<rect x="1000" y="58" width="375" height="664" rx="34" fill="#fff" stroke="#dbe7e6"/>
+<text x="1036" y="132" font-family="Arial" font-size="28" font-weight="700" fill="#16364b">Market signals</text>
+<text x="1036" y="166" font-family="Arial" font-size="16" fill="#6b7e8e">Synthetic local demonstration</text>
+
+<circle cx="1072" cy="246" r="27" fill="#e05f67"/>
+<path d="M1060 234l24 24M1084 234l-24 24" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+<text x="1116" y="242" font-family="Arial" font-size="15" font-weight="700" fill="#16364b">Unusual variation</text>
+<text x="1116" y="265" font-family="Arial" font-size="13" fill="#6b7e8e">Review market and item context</text>
+
+<circle cx="1072" cy="340" r="27" fill="#2e9a70"/>
+<path d="M1059 341l9 10 19-23" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1116" y="336" font-family="Arial" font-size="15" font-weight="700" fill="#16364b">Context matched</text>
+<text x="1116" y="359" font-family="Arial" font-size="13" fill="#6b7e8e">Supply/transport signals available</text>
+
+<circle cx="1072" cy="434" r="27" fill="#e49a42"/>
+<path d="M1058 443h28M1065 426h14v18h-14z" fill="none" stroke="#fff" stroke-width="6"/>
+<text x="1116" y="430" font-family="Arial" font-size="15" font-weight="700" fill="#16364b">Human review</text>
+<text x="1116" y="453" font-family="Arial" font-size="13" fill="#6b7e8e">Screening ≠ market misconduct proof</text>
+
+<rect x="1036" y="528" width="303" height="120" rx="22" fill="#f1fbf6"/>
+<text x="1061" y="565" font-family="Arial" font-size="16" font-weight="700" fill="#16364b">Local-first</text>
+<text x="1061" y="593" font-family="Arial" font-size="14" fill="#64798a">No external APIs • local CSVs</text>
+<text x="1061" y="620" font-family="Arial" font-size="14" fill="#64798a">Transparent heuristics • review required</text>
+</svg>
